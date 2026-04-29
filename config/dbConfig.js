@@ -2,7 +2,7 @@ import mongoose from "mongoose";
 
 const ConnectDB = async() => {
     try {
-        await mongoose.connect(process.env.DATABASE_URL)
+        await mongoose.connect(process.env.DATABASE_ATLAS_URL)
         console.log("DB Connected");
         
     } catch (error) {
